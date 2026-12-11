@@ -35,17 +35,6 @@ By selecting an appropriate timer interval, the display cycles through the digit
 | `timer_parameter.v` or `timer_input.v` | Controls the counting frequency |
 | `udl_counter.v` | Generates values between 0 and 7 |
 
-### Testbench and Simulation
-
-The expected functionality of the design includes:
-
-- The timer generates a pulse after reaching its final value.
-- The counter increments when the timer generates a pulse.
-- The counter cycles through values from 0 to 7.
-- The seven-segment display activates the corresponding digit.
-
-*Insert Part 1 simulation screenshot here.*
-
 ---
 
 ## Part 2 – Complete Seven-Segment Display Driver
@@ -89,19 +78,6 @@ This process continuously repeats for all eight digits, allowing different numbe
 | `sseg` | Controls the seven individual segments |
 | `AN` | Selects the active display digit |
 | `DP` | Controls the decimal point |
-
-### Testbench and Simulation
-
-The expected functionality of the complete display driver includes:
-
-- Correct selection of all eight digits.
-- Correct display of hexadecimal values from 0 to F.
-- Independent control of each digit.
-- Correct decimal point operation.
-- Correct enabling and disabling of individual digits.
-- Continuous switching between display digits.
-
-*Insert Part 2 simulation screenshot here.*
 
 ---
 
@@ -165,7 +141,8 @@ The expected functionality of the counter application includes:
 - Correct conversion of binary values into decimal digits.
 - Correct display of counter values between 0 and 255.
 
-*Insert Part 3 simulation screenshot here.*
+<img width="479" height="236" alt="image" src="https://github.com/user-attachments/assets/1ba53002-08aa-44b1-86d6-04def1a4df1f" />
+
 
 ---
 
